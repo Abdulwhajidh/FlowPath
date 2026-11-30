@@ -1,0 +1,5 @@
+{
+  "name": "FlowPath",
+  "description": "Turn your ideas into different formats. A calm voice-first prototype for students.",
+  "requestFramePermissions": ["microphone"]
+}
